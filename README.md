@@ -1,5 +1,5 @@
 # HackerNoon's Learn Repo 2.0
-<img src="g.gif" alt="learn_repo_gif" width="1012"/>
+<img width="1280" height="640" alt="learn_repo" src="https://github.com/user-attachments/assets/4c124c05-2411-4088-826f-fc2b9aef0127" /><br>
 
 The Learn Repo has a brand-new experience: [learnrepo.com](https://learnrepo.com)
 
