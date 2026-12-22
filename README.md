@@ -15,14 +15,14 @@ Search it. Spin it. Swipe it. Or open a Track.
 
 Not sure where to start? Hit __Surprise me__ and let the library choose for you.
 
-## The 6 Super-Categories (2026)
+## The 6 Super-Categories (2027)
 
-* [AI & ML](./v_2026/ai-and-ml/README.md) - Explore the latest in artificial intelligence and machine learning - from deep learning breakthroughs to practical ML tutorials and AI ethics discussions.
-* [Engineering](./v_2026/engineering/README.md) - Code. Build. Ship. Everything from web development and DevOps to system design, programming languages, and software architecture.
-* [Cybersecurity](./v_2026/cybersecurity/README.md) - Stay safe online. Security vulnerabilities, ethical hacking, data privacy, and the ever-evolving cyber threat landscape.
-* [Web3](./v_2026/web3/README.md) - Decentralized technologies, blockchain development, DeFi protocols, NFTs, and the future of the internet.
-* [Business](./v_2026/business/README.md) - Startups, marketing, product management, fintech, leadership, and strategies for growing businesses in the digital age.
-* [HackerNoon](./v_2026/hackernoon/README.md) - Stories about tech culture, gaming, writing, productivity, open source, and everything else in the HackerNoon universe.
+* [AI & ML](./v_2027/ai-and-ml/README.md) - Explore the latest in artificial intelligence and machine learning - from deep learning breakthroughs to practical ML tutorials and AI ethics discussions.
+* [Engineering](./v_2027/engineering/README.md) - Code. Build. Ship. Everything from web development and DevOps to system design, programming languages, and software architecture.
+* [Cybersecurity](./v_2027/cybersecurity/README.md) - Stay safe online. Security vulnerabilities, ethical hacking, data privacy, and the ever-evolving cyber threat landscape.
+* [Web3](./v_2027/web3/README.md) - Decentralized technologies, blockchain development, DeFi protocols, NFTs, and the future of the internet.
+* [Business](./v_2027/business/README.md) - Startups, marketing, product management, fintech, leadership, and strategies for growing businesses in the digital age.
+* [HackerNoon](./v_2027/hackernoon/README.md) - Stories about tech culture, gaming, writing, productivity, open source, and everything else in the HackerNoon universe.
 
 
 ## Repo Structure
@@ -31,13 +31,14 @@ Not sure where to start? Hit __Surprise me__ and let the library choose for you.
 learn/
 ├── README.md            ← you are here
 ├── g.gif                
-├── v_2026/              ← Learn Repo 2.0: the six tracks
+├── v_2027/              ← Learn Repo 2.0: the six tracks (current, refreshed Dec 2026)
 │   ├── ai-and-ml/
 │   ├── business/
 │   ├── cybersecurity/
 │   ├── engineering/
 │   ├── hackernoon/      ← General Tech
 │   └── web3/
+├── v_2026/              ← previous edition (Apr 2026)
 └── v_archive/           ← Learn Repo 1.0 (2023)
 ```
 ## Learn Repo 1.0 (2023)
@@ -49,7 +50,7 @@ The original Learn Repo ordered technology stories by **editor-chosen subject** 
 Found a broken link, a missing topic, or a story that belongs in a listicle?
  
 1. **Open an issue** describing the topic or link.
-2. Or **fork the repo**, make your change in the right track folder under `v_2026/`, and **open a pull request**.
+2. Or **fork the repo**, make your change in the right track folder under `v_2027/`, and **open a pull request**.
  
 Listicles are curated by HackerNoon editors, so suggestions are reviewed before they're merged.
  
